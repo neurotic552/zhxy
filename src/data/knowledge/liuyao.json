@@ -1,0 +1,464 @@
+[
+  {
+    "key": "hexagram.乾为天",
+    "title": "乾为天",
+    "content": "主刚健、主动、开创与上行之势，宜自强不息，以正道推进。",
+    "tags": ["liuyao", "hexagram", "乾为天"],
+    "examples": ["常用断语：可进取，但不可骄躁。"]
+  },
+  {
+    "key": "hexagram.坤为地",
+    "title": "坤为地",
+    "content": "主承载、包容、顺势、厚德与稳定支持，宜以柔顺成事。",
+    "tags": ["liuyao", "hexagram", "坤为地"],
+    "examples": ["常用断语：利配合、利承接，不宜争先。"]
+  },
+  {
+    "key": "hexagram.水雷屯",
+    "title": "水雷屯",
+    "content": "主初生艰难、万事起头不易，宜先立足、缓进、聚拢资源。",
+    "tags": ["liuyao", "hexagram", "水雷屯"],
+    "examples": ["常用断语：开局有阻，守序可通。"]
+  },
+  {
+    "key": "hexagram.山水蒙",
+    "title": "山水蒙",
+    "content": "主启蒙、学习、去惑与建立方法，宜先求明白再求速度。",
+    "tags": ["liuyao", "hexagram", "山水蒙"],
+    "examples": ["常用断语：先问清方向，再谈推进。"]
+  },
+  {
+    "key": "hexagram.水天需",
+    "title": "水天需",
+    "content": "主等待、蓄势、观察时机，宜忍耐，不可急进。",
+    "tags": ["liuyao", "hexagram", "水天需"],
+    "examples": ["常用断语：时机未足，先备后动。"]
+  },
+  {
+    "key": "hexagram.天水讼",
+    "title": "天水讼",
+    "content": "主争议、冲突、辩理与对立，宜守中道，忌硬碰硬。",
+    "tags": ["liuyao", "hexagram", "天水讼"],
+    "examples": ["常用断语：有争则损，宜求调解。"]
+  },
+  {
+    "key": "hexagram.地水师",
+    "title": "地水师",
+    "content": "主组织、统筹、纪律与集体行动，利于按秩序推进大事。",
+    "tags": ["liuyao", "hexagram", "地水师"],
+    "examples": ["常用断语：重规矩，方可成军。"]
+  },
+  {
+    "key": "hexagram.地天泰",
+    "title": "地天泰",
+    "content": "主上下通达、气机顺畅、合作融通，利推进与协调。",
+    "tags": ["liuyao", "hexagram", "地天泰"],
+    "examples": ["常用断语：当前多利合作与通关。"]
+  },
+  {
+    "key": "hexagram.天地否",
+    "title": "天地否",
+    "content": "主闭塞、失和、上下不通，宜守正，不宜强行突破。",
+    "tags": ["liuyao", "hexagram", "天地否"],
+    "examples": ["常用断语：眼下不通，待时转局。"]
+  },
+  {
+    "key": "hexagram.天火同人",
+    "title": "天火同人",
+    "content": "主同道协作、公开联结、群体合作，利建立共同目标。",
+    "tags": ["liuyao", "hexagram", "天火同人"],
+    "examples": ["常用断语：得人和，则事易成。"]
+  },
+  {
+    "key": "hexagram.火天大有",
+    "title": "火天大有",
+    "content": "主资源丰厚、收获显化、掌控力增强，宜持盈守正。",
+    "tags": ["liuyao", "hexagram", "火天大有"],
+    "examples": ["常用断语：可得其成，但忌过满。"]
+  },
+  {
+    "key": "hexagram.地山谦",
+    "title": "地山谦",
+    "content": "主谦逊、自持、收锋、以退为进，反而更易得助。",
+    "tags": ["liuyao", "hexagram", "地山谦"],
+    "examples": ["常用断语：越稳越有利，忌自满。"]
+  },
+  {
+    "key": "hexagram.雷地豫",
+    "title": "雷地豫",
+    "content": "主喜悦发动、气势提升、预备推动，利振作士气。",
+    "tags": ["liuyao", "hexagram", "雷地豫"],
+    "examples": ["常用断语：顺势鼓舞，可得响应。"]
+  },
+  {
+    "key": "hexagram.泽雷随",
+    "title": "泽雷随",
+    "content": "主顺势而动、随时调整、因机应变，利灵活配合。",
+    "tags": ["liuyao", "hexagram", "泽雷随"],
+    "examples": ["常用断语：宜顺势，不宜逆势硬拗。"]
+  },
+  {
+    "key": "hexagram.山风蛊",
+    "title": "山风蛊",
+    "content": "主旧弊待治、积问题修复、结构整顿，宜先治根源。",
+    "tags": ["liuyao", "hexagram", "山风蛊"],
+    "examples": ["常用断语：先清积弊，再谈新局。"]
+  },
+  {
+    "key": "hexagram.地泽临",
+    "title": "地泽临",
+    "content": "主临近、照看、扶持与下行而治，利管理与推进。",
+    "tags": ["liuyao", "hexagram", "地泽临"],
+    "examples": ["常用断语：当前利介入、利指导。"]
+  },
+  {
+    "key": "hexagram.风地观",
+    "title": "风地观",
+    "content": "主观察、审势、示范与静看全局，宜先看透再行动。",
+    "tags": ["liuyao", "hexagram", "风地观"],
+    "examples": ["常用断语：观察为先，不宜躁动。"]
+  },
+  {
+    "key": "hexagram.火雷噬嗑",
+    "title": "火雷噬嗑",
+    "content": "主断决、处理阻碍、依法切开问题，适合处理卡点。",
+    "tags": ["liuyao", "hexagram", "火雷噬嗑"],
+    "examples": ["常用断语：问题要正面咬开，拖延更难。"]
+  },
+  {
+    "key": "hexagram.山火贲",
+    "title": "山火贲",
+    "content": "主修饰、文采、形象包装与外在表现，宜美化但不可失本。",
+    "tags": ["liuyao", "hexagram", "山火贲"],
+    "examples": ["常用断语：可修其表，更要守其实。"]
+  },
+  {
+    "key": "hexagram.山地剥",
+    "title": "山地剥",
+    "content": "主剥落、衰减、旧结构瓦解，宜守核心、减损外耗。",
+    "tags": ["liuyao", "hexagram", "山地剥"],
+    "examples": ["常用断语：不宜扩张，先保根基。"]
+  },
+  {
+    "key": "hexagram.地雷复",
+    "title": "地雷复",
+    "content": "主回归、本心复起、周期重启，利重新开始与修正方向。",
+    "tags": ["liuyao", "hexagram", "地雷复"],
+    "examples": ["常用断语：回头即是机会。"]
+  },
+  {
+    "key": "hexagram.天雷无妄",
+    "title": "天雷无妄",
+    "content": "主真实、自然、守正，不可妄作，宜按本分而行。",
+    "tags": ["liuyao", "hexagram", "天雷无妄"],
+    "examples": ["常用断语：越真越顺，强求则偏。"]
+  },
+  {
+    "key": "hexagram.山天大畜",
+    "title": "山天大畜",
+    "content": "主蓄积、储备、养成与厚积薄发，宜忍耐并持续积累。",
+    "tags": ["liuyao", "hexagram", "山天大畜"],
+    "examples": ["常用断语：先蓄其势，再图大用。"]
+  },
+  {
+    "key": "hexagram.山雷颐",
+    "title": "山雷颐",
+    "content": "主养护、供养、饮食、言语与自我修复，宜关注日常输入。",
+    "tags": ["liuyao", "hexagram", "山雷颐"],
+    "examples": ["常用断语：先养其根，再求其成。"]
+  },
+  {
+    "key": "hexagram.泽风大过",
+    "title": "泽风大过",
+    "content": "主负荷过重、结构超载、压力集中，宜及时调整承重。",
+    "tags": ["liuyao", "hexagram", "泽风大过"],
+    "examples": ["常用断语：已近临界，必须减压。"]
+  },
+  {
+    "key": "hexagram.坎为水",
+    "title": "坎为水",
+    "content": "主险阻、反复、试炼与通过难关的过程，宜守心与韧性。",
+    "tags": ["liuyao", "hexagram", "坎为水"],
+    "examples": ["常用断语：虽有险，但可循序渡过。"]
+  },
+  {
+    "key": "hexagram.离为火",
+    "title": "离为火",
+    "content": "主光明、辨析、附着、照见与显化，宜以清明处事。",
+    "tags": ["liuyao", "hexagram", "离为火"],
+    "examples": ["常用断语：看清本质，则局面易明。"]
+  },
+  {
+    "key": "hexagram.泽山咸",
+    "title": "泽山咸",
+    "content": "主感应、吸引、互相触动与关系起势，利情感互动。",
+    "tags": ["liuyao", "hexagram", "泽山咸"],
+    "examples": ["常用断语：有感则动，关系可进。"]
+  },
+  {
+    "key": "hexagram.雷风恒",
+    "title": "雷风恒",
+    "content": "主恒常、持久、长期经营与稳定方向，贵在不轻易改道。",
+    "tags": ["liuyao", "hexagram", "雷风恒"],
+    "examples": ["常用断语：守得住，才见结果。"]
+  },
+  {
+    "key": "hexagram.天山遁",
+    "title": "天山遁",
+    "content": "主退避、保全、暂避锋芒，利以退求存，不宜硬扛。",
+    "tags": ["liuyao", "hexagram", "天山遁"],
+    "examples": ["常用断语：退一步，是为了稳住局面。"]
+  },
+  {
+    "key": "hexagram.雷天大壮",
+    "title": "雷天大壮",
+    "content": "主力量强盛、势能外放与推进欲增强，宜守礼，不可逞强。",
+    "tags": ["liuyao", "hexagram", "雷天大壮"],
+    "examples": ["常用断语：有力可用，但不可过界。"]
+  },
+  {
+    "key": "hexagram.火地晋",
+    "title": "火地晋",
+    "content": "主晋升、前进、显现、被看见，利事业与名声提升。",
+    "tags": ["liuyao", "hexagram", "火地晋"],
+    "examples": ["常用断语：向上有门，但需持续发光。"]
+  },
+  {
+    "key": "hexagram.地火明夷",
+    "title": "地火明夷",
+    "content": "主光明受伤、藏锋、保全实力，宜隐忍而非硬显。",
+    "tags": ["liuyao", "hexagram", "地火明夷"],
+    "examples": ["常用断语：先护住内核，再等时机。"]
+  },
+  {
+    "key": "hexagram.风火家人",
+    "title": "风火家人",
+    "content": "主家庭秩序、角色分工、内外有位，利整顿关系规则。",
+    "tags": ["liuyao", "hexagram", "风火家人"],
+    "examples": ["常用断语：先正内部，外部才稳。"]
+  },
+  {
+    "key": "hexagram.火泽睽",
+    "title": "火泽睽",
+    "content": "主分歧、异向、立场不同，宜求同存异，减少正面碰撞。",
+    "tags": ["liuyao", "hexagram", "火泽睽"],
+    "examples": ["常用断语：意见不一，可分路而行。"]
+  },
+  {
+    "key": "hexagram.水山蹇",
+    "title": "水山蹇",
+    "content": "主行路受阻、处处艰难，宜回头整顿、绕路或求助。",
+    "tags": ["liuyao", "hexagram", "水山蹇"],
+    "examples": ["常用断语：硬闯不利，先修路径。"]
+  },
+  {
+    "key": "hexagram.地水解",
+    "title": "地水解",
+    "content": "主疏解、松绑、释放压力与问题渐开，利化解与修复。",
+    "tags": ["liuyao", "hexagram", "地水解"],
+    "examples": ["常用断语：困局正在松开。"]
+  },
+  {
+    "key": "hexagram.山泽损",
+    "title": "山泽损",
+    "content": "主减损、节制、去冗余与以退补缺，宜先减法再优化。",
+    "tags": ["liuyao", "hexagram", "山泽损"],
+    "examples": ["常用断语：舍得减，才有空间调正。"]
+  },
+  {
+    "key": "hexagram.风雷益",
+    "title": "风雷益",
+    "content": "主增益、扶助、投入得回响，利增长与关系加成。",
+    "tags": ["liuyao", "hexagram", "风雷益"],
+    "examples": ["常用断语：主动投入，多有回报。"]
+  },
+  {
+    "key": "hexagram.泽天夬",
+    "title": "泽天夬",
+    "content": "主决断、宣告、破局与果断切开，宜明晰而不拖延。",
+    "tags": ["liuyao", "hexagram", "泽天夬"],
+    "examples": ["常用断语：该断则断，拖则更损。"]
+  },
+  {
+    "key": "hexagram.天风姤",
+    "title": "天风姤",
+    "content": "主突遇、相逢、外来变量介入，宜辨识边界与风险。",
+    "tags": ["liuyao", "hexagram", "天风姤"],
+    "examples": ["常用断语：来得突然，需先辨真伪。"]
+  },
+  {
+    "key": "hexagram.泽地萃",
+    "title": "泽地萃",
+    "content": "主聚集、凝合、资源会拢与集体效应，利整合人心。",
+    "tags": ["liuyao", "hexagram", "泽地萃"],
+    "examples": ["常用断语：合则势成，散则力弱。"]
+  },
+  {
+    "key": "hexagram.地风升",
+    "title": "地风升",
+    "content": "主稳步上升、循序推进、由低向高，贵在持续积累。",
+    "tags": ["liuyao", "hexagram", "地风升"],
+    "examples": ["常用断语：缓进反而更稳。"]
+  },
+  {
+    "key": "hexagram.泽水困",
+    "title": "泽水困",
+    "content": "主困局、受限、资源不足与行动受压，宜守心等待转机。",
+    "tags": ["liuyao", "hexagram", "泽水困"],
+    "examples": ["常用断语：暂困不久，重在稳住。"]
+  },
+  {
+    "key": "hexagram.地风井",
+    "title": "地风井",
+    "content": "主井养、供给、基础系统与长期价值，宜修基础而非求快。",
+    "tags": ["liuyao", "hexagram", "地风井"],
+    "examples": ["常用断语：把底层做好，后续自稳。"]
+  },
+  {
+    "key": "hexagram.泽火革",
+    "title": "泽火革",
+    "content": "主变革、换轨、旧制更新，宜先定方向，再正式改革。",
+    "tags": ["liuyao", "hexagram", "泽火革"],
+    "examples": ["常用断语：该换则换，但要有章法。"]
+  },
+  {
+    "key": "hexagram.火风鼎",
+    "title": "火风鼎",
+    "content": "主承载、升级、器皿成形与新结构稳定，利建立新格局。",
+    "tags": ["liuyao", "hexagram", "火风鼎"],
+    "examples": ["常用断语：新局可立，重在承载能力。"]
+  },
+  {
+    "key": "hexagram.震为雷",
+    "title": "震为雷",
+    "content": "主惊动、启动、变化骤起与外力催动，宜快速应变。",
+    "tags": ["liuyao", "hexagram", "震为雷"],
+    "examples": ["常用断语：变动突发，先稳后动。"]
+  },
+  {
+    "key": "hexagram.艮为山",
+    "title": "艮为山",
+    "content": "主止、界限、收束、稳定与知道何时停下，宜见好就收。",
+    "tags": ["liuyao", "hexagram", "艮为山"],
+    "examples": ["常用断语：该停就停，止中有利。"]
+  },
+  {
+    "key": "hexagram.风山渐",
+    "title": "风山渐",
+    "content": "主渐进、缓升、循序而成，适合长期布局，不利急成。",
+    "tags": ["liuyao", "hexagram", "风山渐"],
+    "examples": ["常用断语：慢就是快。"]
+  },
+  {
+    "key": "hexagram.雷泽归妹",
+    "title": "雷泽归妹",
+    "content": "主非正位之合、仓促结合与关系不稳，宜慎重处理联结。",
+    "tags": ["liuyao", "hexagram", "雷泽归妹"],
+    "examples": ["常用断语：合得急，未必稳。"]
+  },
+  {
+    "key": "hexagram.雷火丰",
+    "title": "雷火丰",
+    "content": "主丰盛、高潮、显化与曝光上升，同时需防过满后转衰。",
+    "tags": ["liuyao", "hexagram", "雷火丰"],
+    "examples": ["常用断语：盛极需守，不可再躁。"]
+  },
+  {
+    "key": "hexagram.火山旅",
+    "title": "火山旅",
+    "content": "主旅途、过渡、寄居与临时状态，宜灵活但不要失本。",
+    "tags": ["liuyao", "hexagram", "火山旅"],
+    "examples": ["常用断语：暂居之局，先求安稳。"]
+  },
+  {
+    "key": "hexagram.巽为风",
+    "title": "巽为风",
+    "content": "主渗透、进入、柔顺推进与布局，利沟通与渐进影响。",
+    "tags": ["liuyao", "hexagram", "巽为风"],
+    "examples": ["常用断语：以柔入局，比强推更有效。"]
+  },
+  {
+    "key": "hexagram.兑为泽",
+    "title": "兑为泽",
+    "content": "主喜悦、表达、说服、社交互动与轻盈交流，利沟通与谈判。",
+    "tags": ["liuyao", "hexagram", "兑为泽"],
+    "examples": ["常用断语：以悦动人，可开局。"]
+  },
+  {
+    "key": "hexagram.风水涣",
+    "title": "风水涣",
+    "content": "主涣散、疏解、打散僵局，宜先松开过度凝结的结构。",
+    "tags": ["liuyao", "hexagram", "风水涣"],
+    "examples": ["常用断语：先散后聚，局面才活。"]
+  },
+  {
+    "key": "hexagram.水泽节",
+    "title": "水泽节",
+    "content": "主节制、边界、制度、配额管理，利建立规则与限度。",
+    "tags": ["liuyao", "hexagram", "水泽节"],
+    "examples": ["常用断语：有限制，反而有秩序。"]
+  },
+  {
+    "key": "hexagram.风泽中孚",
+    "title": "风泽中孚",
+    "content": "主诚信、真实、内核可信与以诚感人，利建立信任。",
+    "tags": ["liuyao", "hexagram", "风泽中孚"],
+    "examples": ["常用断语：以诚为本，则外应自来。"]
+  },
+  {
+    "key": "hexagram.雷山小过",
+    "title": "雷山小过",
+    "content": "主小事可成、大事不宜，宜谨慎微调，不宜过度冒进。",
+    "tags": ["liuyao", "hexagram", "雷山小过"],
+    "examples": ["常用断语：重细节，轻豪赌。"]
+  },
+  {
+    "key": "hexagram.水火既济",
+    "title": "水火既济",
+    "content": "主阶段完成、秩序暂成，但完成之后仍需防后续反转。",
+    "tags": ["liuyao", "hexagram", "水火既济"],
+    "examples": ["常用断语：成局之后，更要稳守。"]
+  },
+  {
+    "key": "hexagram.火水未济",
+    "title": "火水未济",
+    "content": "主未竟之局、收尾未完、仍在过渡中，宜继续补全最后环节。",
+    "tags": ["liuyao", "hexagram", "火水未济"],
+    "examples": ["常用断语：还差最后一步，不可松懈。"]
+  },
+  {
+    "key": "liuqin.父母",
+    "title": "父母",
+    "content": "父母类象对应文书、合同、学历、长辈、规则、证件与支持系统。",
+    "tags": ["liuyao", "liuqin", "父母"],
+    "examples": ["问签约可指合同，问考试可指知识与文书。"]
+  },
+  {
+    "key": "liuqin.兄弟",
+    "title": "兄弟",
+    "content": "兄弟类象对应同辈、伙伴、竞争、分财、消耗与同类力量。",
+    "tags": ["liuyao", "liuqin", "兄弟"],
+    "examples": ["问财时兄弟旺，常提示成本增加或分利。"]
+  },
+  {
+    "key": "liuqin.官鬼",
+    "title": "官鬼",
+    "content": "官鬼类象对应压力、职位、责任、规训、疾病、阻力与外部约束。",
+    "tags": ["liuyao", "liuqin", "官鬼"],
+    "examples": ["问工作可指职位与考核，问健康可指病因压力。"]
+  },
+  {
+    "key": "liuqin.妻财",
+    "title": "妻财",
+    "content": "妻财类象对应财富、收益、现实资源、项目回报与可支配利益。",
+    "tags": ["liuyao", "liuqin", "妻财"],
+    "examples": ["问财运时常以财爻为核心观察点。"]
+  },
+  {
+    "key": "liuqin.子孙",
+    "title": "子孙",
+    "content": "子孙类象对应结果、释放、创意、享乐、福气与减压出口。",
+    "tags": ["liuyao", "liuqin", "子孙"],
+    "examples": ["问结果时，子孙爻常帮助看最终落点与舒展度。"]
+  }
+]

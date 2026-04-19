@@ -1,0 +1,1426 @@
+{
+    "阿坝":  {
+               "latitude":  32.9,
+               "longitude":  101.7
+           },
+    "阿克苏":  {
+                "latitude":  41.17,
+                "longitude":  80.27
+            },
+    "阿拉善盟":  {
+                 "latitude":  38.83,
+                 "longitude":  105.67
+             },
+    "阿勒泰":  {
+                "latitude":  47.85,
+                "longitude":  88.13
+            },
+    "阿里":  {
+               "latitude":  32.5,
+               "longitude":  80.1
+           },
+    "安康":  {
+               "latitude":  32.68,
+               "longitude":  109.02
+           },
+    "安庆":  {
+               "latitude":  30.53,
+               "longitude":  117.05
+           },
+    "安顺":  {
+               "latitude":  26.25,
+               "longitude":  105.95
+           },
+    "安阳":  {
+               "latitude":  36.1,
+               "longitude":  114.38
+           },
+    "鞍山":  {
+               "latitude":  41.1,
+               "longitude":  122.98
+           },
+    "澳门":  {
+               "latitude":  22.13,
+               "longitude":  113.33
+           },
+    "巴彦淖尔":  {
+                 "latitude":  40.75,
+                 "longitude":  107.42
+             },
+    "巴音郭楞":  {
+                 "latitude":  41.77,
+                 "longitude":  86.15
+             },
+    "巴中":  {
+               "latitude":  31.85,
+               "longitude":  106.77
+           },
+    "白城":  {
+               "latitude":  45.62,
+               "longitude":  122.83
+           },
+    "白山":  {
+               "latitude":  41.93,
+               "longitude":  126.42
+           },
+    "白银":  {
+               "latitude":  36.55,
+               "longitude":  104.18
+           },
+    "百色":  {
+               "latitude":  23.9,
+               "longitude":  106.62
+           },
+    "蚌埠":  {
+               "latitude":  32.92,
+               "longitude":  117.38
+           },
+    "包头":  {
+               "latitude":  40.65,
+               "longitude":  109.83
+           },
+    "宝鸡":  {
+               "latitude":  34.37,
+               "longitude":  107.13
+           },
+    "保定":  {
+               "latitude":  38.87,
+               "longitude":  115.47
+           },
+    "保山":  {
+               "latitude":  25.12,
+               "longitude":  99.17
+           },
+    "北海":  {
+               "latitude":  21.48,
+               "longitude":  109.12
+           },
+    "北京":  {
+               "latitude":  39.9,
+               "longitude":  116.4
+           },
+    "本溪":  {
+               "latitude":  41.3,
+               "longitude":  123.77
+           },
+    "毕节":  {
+               "latitude":  27.3,
+               "longitude":  105.28
+           },
+    "滨州":  {
+               "latitude":  37.38,
+               "longitude":  117.97
+           },
+    "亳州":  {
+               "latitude":  33.85,
+               "longitude":  115.78
+           },
+    "博尔塔拉":  {
+                 "latitude":  44.9,
+                 "longitude":  82.07
+             },
+    "沧州":  {
+               "latitude":  38.3,
+               "longitude":  116.83
+           },
+    "昌都":  {
+               "latitude":  31.13,
+               "longitude":  97.18
+           },
+    "昌吉":  {
+               "latitude":  44.02,
+               "longitude":  87.3
+           },
+    "常德":  {
+               "latitude":  29.05,
+               "longitude":  111.68
+           },
+    "常州":  {
+               "latitude":  31.78,
+               "longitude":  119.95
+           },
+    "巢湖":  {
+               "latitude":  31.6,
+               "longitude":  117.87
+           },
+    "朝阳":  {
+               "latitude":  41.58,
+               "longitude":  120.47
+           },
+    "潮州":  {
+               "latitude":  23.67,
+               "longitude":  116.62
+           },
+    "郴州":  {
+               "latitude":  25.78,
+               "longitude":  113.02
+           },
+    "成都":  {
+               "latitude":  30.67,
+               "longitude":  104.07
+           },
+    "承德":  {
+               "latitude":  40.97,
+               "longitude":  117.93
+           },
+    "池州":  {
+               "latitude":  30.67,
+               "longitude":  117.48
+           },
+    "赤峰":  {
+               "latitude":  42.27,
+               "longitude":  118.92
+           },
+    "崇左":  {
+               "latitude":  22.4,
+               "longitude":  107.37
+           },
+    "滁州":  {
+               "latitude":  32.3,
+               "longitude":  118.32
+           },
+    "楚雄":  {
+               "latitude":  25.03,
+               "longitude":  101.55
+           },
+    "达州":  {
+               "latitude":  31.22,
+               "longitude":  107.5
+           },
+    "大理":  {
+               "latitude":  25.6,
+               "longitude":  100.23
+           },
+    "大连":  {
+               "latitude":  38.92,
+               "longitude":  121.62
+           },
+    "大庆":  {
+               "latitude":  46.58,
+               "longitude":  125.03
+           },
+    "大同":  {
+               "latitude":  46.03,
+               "longitude":  124.82
+           },
+    "大兴安岭":  {
+                 "latitude":  50.42,
+                 "longitude":  124.12
+             },
+    "丹东":  {
+               "latitude":  40.13,
+               "longitude":  124.38
+           },
+    "德宏":  {
+               "latitude":  24.43,
+               "longitude":  98.58
+           },
+    "德阳":  {
+               "latitude":  31.13,
+               "longitude":  104.38
+           },
+    "德州":  {
+               "latitude":  37.45,
+               "longitude":  116.3
+           },
+    "迪庆":  {
+               "latitude":  27.83,
+               "longitude":  99.7
+           },
+    "定西":  {
+               "latitude":  35.58,
+               "longitude":  104.62
+           },
+    "东莞":  {
+               "latitude":  23.05,
+               "longitude":  113.75
+           },
+    "东营":  {
+               "latitude":  37.43,
+               "longitude":  118.67
+           },
+    "鄂尔多斯":  {
+                 "latitude":  39.62,
+                 "longitude":  109.8
+             },
+    "鄂州":  {
+               "latitude":  30.4,
+               "longitude":  114.88
+           },
+    "恩施":  {
+               "latitude":  30.3,
+               "longitude":  109.47
+           },
+    "防城港":  {
+                "latitude":  21.7,
+                "longitude":  108.35
+            },
+    "佛山":  {
+               "latitude":  23.02,
+               "longitude":  113.12
+           },
+    "福州":  {
+               "latitude":  26.08,
+               "longitude":  119.3
+           },
+    "抚顺":  {
+               "latitude":  41.88,
+               "longitude":  123.9
+           },
+    "抚州":  {
+               "latitude":  28,
+               "longitude":  116.35
+           },
+    "阜新":  {
+               "latitude":  42.07,
+               "longitude":  121.75
+           },
+    "阜阳":  {
+               "latitude":  32.9,
+               "longitude":  115.82
+           },
+    "甘南":  {
+               "latitude":  47.92,
+               "longitude":  123.5
+           },
+    "甘孜":  {
+               "latitude":  30.05,
+               "longitude":  101.97
+           },
+    "赣州":  {
+               "latitude":  25.83,
+               "longitude":  114.93
+           },
+    "高雄":  {
+               "latitude":  22.63,
+               "longitude":  120.37
+           },
+    "固原":  {
+               "latitude":  36,
+               "longitude":  106.28
+           },
+    "广安":  {
+               "latitude":  30.47,
+               "longitude":  106.63
+           },
+    "广元":  {
+               "latitude":  32.43,
+               "longitude":  105.83
+           },
+    "广州":  {
+               "latitude":  23.13,
+               "longitude":  113.27
+           },
+    "贵港":  {
+               "latitude":  23.1,
+               "longitude":  109.6
+           },
+    "贵阳":  {
+               "latitude":  26.65,
+               "longitude":  106.63
+           },
+    "桂林":  {
+               "latitude":  25.28,
+               "longitude":  110.28
+           },
+    "果洛":  {
+               "latitude":  34.48,
+               "longitude":  100.23
+           },
+    "哈尔滨":  {
+                "latitude":  45.8,
+                "longitude":  126.53
+            },
+    "哈密":  {
+               "latitude":  42.83,
+               "longitude":  93.52
+           },
+    "海北":  {
+               "latitude":  36.97,
+               "longitude":  100.9
+           },
+    "海东":  {
+               "latitude":  36.5,
+               "longitude":  102.12
+           },
+    "海口":  {
+               "latitude":  20.03,
+               "longitude":  110.32
+           },
+    "海南自治州":  {
+                  "latitude":  35.895,
+                  "longitude":  102.375
+              },
+    "海西":  {
+               "latitude":  37.37,
+               "longitude":  97.37
+           },
+    "邯郸":  {
+               "latitude":  36.62,
+               "longitude":  114.48
+           },
+    "汉中":  {
+               "latitude":  33.07,
+               "longitude":  107.02
+           },
+    "杭州":  {
+               "latitude":  30.28,
+               "longitude":  120.15
+           },
+    "合肥":  {
+               "latitude":  31.83,
+               "longitude":  117.25
+           },
+    "和田":  {
+               "latitude":  37.12,
+               "longitude":  79.92
+           },
+    "河池":  {
+               "latitude":  24.7,
+               "longitude":  108.07
+           },
+    "河源":  {
+               "latitude":  23.73,
+               "longitude":  114.7
+           },
+    "菏泽":  {
+               "latitude":  35.26,
+               "longitude":  115.585
+           },
+    "贺州":  {
+               "latitude":  24.42,
+               "longitude":  111.55
+           },
+    "鹤壁":  {
+               "latitude":  35.75,
+               "longitude":  114.28
+           },
+    "鹤岗":  {
+               "latitude":  47.33,
+               "longitude":  130.27
+           },
+    "黑河":  {
+               "latitude":  50.25,
+               "longitude":  127.48
+           },
+    "衡水":  {
+               "latitude":  37.73,
+               "longitude":  115.68
+           },
+    "衡阳":  {
+               "latitude":  26.9,
+               "longitude":  112.57
+           },
+    "红河":  {
+               "latitude":  23.37,
+               "longitude":  103.4
+           },
+    "呼和浩特":  {
+                 "latitude":  40.83,
+                 "longitude":  111.73
+             },
+    "呼伦贝尔":  {
+                 "latitude":  49.22,
+                 "longitude":  119.77
+             },
+    "葫芦岛":  {
+                "latitude":  40.72,
+                "longitude":  120.83
+            },
+    "湖州":  {
+               "latitude":  30.9,
+               "longitude":  120.08
+           },
+    "花莲":  {
+               "latitude":  23.98,
+               "longitude":  121.6
+           },
+    "怀化":  {
+               "latitude":  27.57,
+               "longitude":  110
+           },
+    "淮安":  {
+               "latitude":  33.62,
+               "longitude":  119.02
+           },
+    "淮北":  {
+               "latitude":  33.95,
+               "longitude":  116.8
+           },
+    "淮南":  {
+               "latitude":  32.63,
+               "longitude":  117
+           },
+    "黄冈":  {
+               "latitude":  30.45,
+               "longitude":  114.87
+           },
+    "黄南":  {
+               "latitude":  35.52,
+               "longitude":  102.02
+           },
+    "黄山":  {
+               "latitude":  29.72,
+               "longitude":  118.33
+           },
+    "黄石":  {
+               "latitude":  30.2,
+               "longitude":  115.03
+           },
+    "惠州":  {
+               "latitude":  23.12,
+               "longitude":  114.42
+           },
+    "鸡西":  {
+               "latitude":  45.3,
+               "longitude":  130.97
+           },
+    "基隆":  {
+               "latitude":  25.13,
+               "longitude":  121.73
+           },
+    "吉安":  {
+               "latitude":  27.05,
+               "longitude":  114.9
+           },
+    "吉林市":  {
+                "latitude":  43.83,
+                "longitude":  126.55
+            },
+    "济南":  {
+               "latitude":  36.67,
+               "longitude":  116.98
+           },
+    "济宁":  {
+               "latitude":  35.42,
+               "longitude":  116.58
+           },
+    "佳木斯":  {
+                "latitude":  46.82,
+                "longitude":  130.37
+            },
+    "嘉兴":  {
+               "latitude":  30.75,
+               "longitude":  120.75
+           },
+    "嘉义":  {
+               "latitude":  23.48,
+               "longitude":  120.43
+           },
+    "嘉峪关":  {
+                "latitude":  39.8,
+                "longitude":  98.27
+            },
+    "江门":  {
+               "latitude":  22.58,
+               "longitude":  113.08
+           },
+    "焦作":  {
+               "latitude":  35.22,
+               "longitude":  113.25
+           },
+    "揭阳":  {
+               "latitude":  23.55,
+               "longitude":  116.37
+           },
+    "金昌":  {
+               "latitude":  38.5,
+               "longitude":  102.18
+           },
+    "金华":  {
+               "latitude":  29.08,
+               "longitude":  119.65
+           },
+    "金门":  {
+               "latitude":  24.43,
+               "longitude":  118.32
+           },
+    "锦州":  {
+               "latitude":  41.1,
+               "longitude":  121.13
+           },
+    "晋城":  {
+               "latitude":  35.5,
+               "longitude":  112.83
+           },
+    "晋中":  {
+               "latitude":  37.68,
+               "longitude":  112.75
+           },
+    "荆门":  {
+               "latitude":  31.03,
+               "longitude":  112.2
+           },
+    "荆州":  {
+               "latitude":  30.33,
+               "longitude":  112.23
+           },
+    "景德镇":  {
+                "latitude":  29.27,
+                "longitude":  117.17
+            },
+    "九江":  {
+               "latitude":  29.62,
+               "longitude":  115.88
+           },
+    "酒泉":  {
+               "latitude":  39.75,
+               "longitude":  98.52
+           },
+    "喀什":  {
+               "latitude":  39.47,
+               "longitude":  75.98
+           },
+    "开封":  {
+               "latitude":  34.8,
+               "longitude":  114.3
+           },
+    "克拉玛依":  {
+                 "latitude":  45.6,
+                 "longitude":  84.87
+             },
+    "克孜勒苏柯尔克孜":  {
+                     "latitude":  39.76,
+                     "longitude":  76.205
+                 },
+    "昆明":  {
+               "latitude":  25.05,
+               "longitude":  102.72
+           },
+    "拉萨":  {
+               "latitude":  29.65,
+               "longitude":  91.13
+           },
+    "来宾":  {
+               "latitude":  23.73,
+               "longitude":  109.23
+           },
+    "莱芜":  {
+               "latitude":  36.22,
+               "longitude":  117.67
+           },
+    "兰州":  {
+               "latitude":  36.07,
+               "longitude":  103.82
+           },
+    "廊坊":  {
+               "latitude":  39.52,
+               "longitude":  116.7
+           },
+    "乐山":  {
+               "latitude":  29.57,
+               "longitude":  103.77
+           },
+    "丽江":  {
+               "latitude":  26.88,
+               "longitude":  100.23
+           },
+    "丽水":  {
+               "latitude":  28.45,
+               "longitude":  119.92
+           },
+    "连江":  {
+               "latitude":  26.2,
+               "longitude":  119.53
+           },
+    "连云港":  {
+                "latitude":  34.6,
+                "longitude":  119.22
+            },
+    "凉山":  {
+               "latitude":  27.9,
+               "longitude":  102.27
+           },
+    "辽阳":  {
+               "latitude":  41.22,
+               "longitude":  123.07
+           },
+    "辽源":  {
+               "latitude":  42.88,
+               "longitude":  125.13
+           },
+    "聊城":  {
+               "latitude":  36.45,
+               "longitude":  115.98
+           },
+    "林芝":  {
+               "latitude":  29.68,
+               "longitude":  94.37
+           },
+    "临沧":  {
+               "latitude":  23.88,
+               "longitude":  100.08
+           },
+    "临汾":  {
+               "latitude":  36.08,
+               "longitude":  111.52
+           },
+    "临夏":  {
+               "latitude":  35.5,
+               "longitude":  103
+           },
+    "临沂":  {
+               "latitude":  35.05,
+               "longitude":  118.35
+           },
+    "柳州":  {
+               "latitude":  24.33,
+               "longitude":  109.42
+           },
+    "六安":  {
+               "latitude":  31.77,
+               "longitude":  116.5
+           },
+    "六盘水":  {
+                "latitude":  26.6,
+                "longitude":  104.83
+            },
+    "龙岩":  {
+               "latitude":  25.1,
+               "longitude":  117.03
+           },
+    "陇南":  {
+               "latitude":  33.4,
+               "longitude":  104.92
+           },
+    "娄底":  {
+               "latitude":  27.73,
+               "longitude":  112
+           },
+    "泸州":  {
+               "latitude":  28.87,
+               "longitude":  105.43
+           },
+    "洛阳":  {
+               "latitude":  34.62,
+               "longitude":  112.45
+           },
+    "漯河":  {
+               "latitude":  33.58,
+               "longitude":  114.02
+           },
+    "吕梁":  {
+               "latitude":  37.52,
+               "longitude":  111.13
+           },
+    "马鞍山":  {
+                "latitude":  31.7,
+                "longitude":  118.5
+            },
+    "茂名":  {
+               "latitude":  21.67,
+               "longitude":  110.92
+           },
+    "眉山":  {
+               "latitude":  30.05,
+               "longitude":  103.83
+           },
+    "梅州":  {
+               "latitude":  24.28,
+               "longitude":  116.12
+           },
+    "绵阳":  {
+               "latitude":  31.47,
+               "longitude":  104.73
+           },
+    "苗栗":  {
+               "latitude":  24.53,
+               "longitude":  120.8
+           },
+    "牡丹江":  {
+                "latitude":  44.58,
+                "longitude":  129.6
+            },
+    "那曲":  {
+               "latitude":  31.48,
+               "longitude":  92.07
+           },
+    "南昌":  {
+               "latitude":  28.68,
+               "longitude":  115.85
+           },
+    "南充":  {
+               "latitude":  30.78,
+               "longitude":  106.08
+           },
+    "南京":  {
+               "latitude":  32.07,
+               "longitude":  118.78
+           },
+    "南宁":  {
+               "latitude":  22.82,
+               "longitude":  108.37
+           },
+    "南平":  {
+               "latitude":  26.65,
+               "longitude":  118.17
+           },
+    "南通":  {
+               "latitude":  31.98,
+               "longitude":  120.88
+           },
+    "南投":  {
+               "latitude":  23.92,
+               "longitude":  120.67
+           },
+    "内江":  {
+               "latitude":  29.58,
+               "longitude":  105.05
+           },
+    "宁德":  {
+               "latitude":  26.67,
+               "longitude":  119.52
+           },
+    "怒江":  {
+               "latitude":  25.85,
+               "longitude":  98.85
+           },
+    "攀枝花":  {
+                "latitude":  26.58,
+                "longitude":  101.72
+            },
+    "盘锦":  {
+               "latitude":  41.12,
+               "longitude":  122.07
+           },
+    "澎湖":  {
+               "latitude":  23.58,
+               "longitude":  119.58
+           },
+    "平顶山":  {
+                "latitude":  33.77,
+                "longitude":  113.18
+            },
+    "平凉":  {
+               "latitude":  35.55,
+               "longitude":  106.67
+           },
+    "屏东":  {
+               "latitude":  22.67,
+               "longitude":  120.48
+           },
+    "萍乡":  {
+               "latitude":  27.63,
+               "longitude":  113.85
+           },
+    "莆田":  {
+               "latitude":  25.43,
+               "longitude":  119
+           },
+    "濮阳":  {
+               "latitude":  35.77,
+               "longitude":  115.03
+           },
+    "普洱":  {
+               "latitude":  23.43,
+               "longitude":  100.735
+           },
+    "七台河":  {
+                "latitude":  45.78,
+                "longitude":  130.95
+            },
+    "齐齐哈尔":  {
+                 "latitude":  47.33,
+                 "longitude":  123.95
+             },
+    "黔东南":  {
+                "latitude":  26.58,
+                "longitude":  107.97
+            },
+    "黔南":  {
+               "latitude":  26.27,
+               "longitude":  107.52
+           },
+    "黔西南":  {
+                "latitude":  25.405,
+                "longitude":  105.555
+            },
+    "钦州":  {
+               "latitude":  21.95,
+               "longitude":  108.62
+           },
+    "秦皇岛":  {
+                "latitude":  39.93,
+                "longitude":  119.6
+            },
+    "青岛":  {
+               "latitude":  36.07,
+               "longitude":  120.38
+           },
+    "清远":  {
+               "latitude":  23.7,
+               "longitude":  113.03
+           },
+    "庆阳":  {
+               "latitude":  35.73,
+               "longitude":  107.63
+           },
+    "曲靖":  {
+               "latitude":  25.5,
+               "longitude":  103.8
+           },
+    "衢州":  {
+               "latitude":  28.93,
+               "longitude":  118.87
+           },
+    "泉州":  {
+               "latitude":  24.88,
+               "longitude":  118.67
+           },
+    "日喀则":  {
+                "latitude":  29.27,
+                "longitude":  88.88
+            },
+    "日照":  {
+               "latitude":  35.42,
+               "longitude":  119.52
+           },
+    "三门峡":  {
+                "latitude":  34.78,
+                "longitude":  111.2
+            },
+    "三明":  {
+               "latitude":  26.27,
+               "longitude":  117.62
+           },
+    "三亚":  {
+               "latitude":  18.25,
+               "longitude":  109.5
+           },
+    "厦门":  {
+               "latitude":  24.48,
+               "longitude":  118.08
+           },
+    "山南":  {
+               "latitude":  29.23,
+               "longitude":  91.77
+           },
+    "汕头":  {
+               "latitude":  23.35,
+               "longitude":  116.68
+           },
+    "汕尾":  {
+               "latitude":  22.78,
+               "longitude":  115.37
+           },
+    "商洛":  {
+               "latitude":  33.87,
+               "longitude":  109.93
+           },
+    "商丘":  {
+               "latitude":  34.45,
+               "longitude":  115.65
+           },
+    "上海":  {
+               "latitude":  31.23,
+               "longitude":  121.47
+           },
+    "上饶":  {
+               "latitude":  28.43,
+               "longitude":  117.92
+           },
+    "韶关":  {
+               "latitude":  24.82,
+               "longitude":  113.6
+           },
+    "邵阳":  {
+               "latitude":  27.25,
+               "longitude":  111.47
+           },
+    "绍兴":  {
+               "latitude":  30.08,
+               "longitude":  120.47
+           },
+    "深圳":  {
+               "latitude":  22.55,
+               "longitude":  114.05
+           },
+    "沈阳":  {
+               "latitude":  41.8,
+               "longitude":  123.43
+           },
+    "十堰":  {
+               "latitude":  32.65,
+               "longitude":  110.78
+           },
+    "石家庄":  {
+                "latitude":  38.05,
+                "longitude":  114.52
+            },
+    "石嘴山":  {
+                "latitude":  39.02,
+                "longitude":  106.38
+            },
+    "双鸭山":  {
+                "latitude":  46.63,
+                "longitude":  131.15
+            },
+    "朔州":  {
+               "latitude":  39.33,
+               "longitude":  112.43
+           },
+    "四平":  {
+               "latitude":  43.17,
+               "longitude":  124.35
+           },
+    "松原":  {
+               "latitude":  45.13,
+               "longitude":  124.82
+           },
+    "苏州":  {
+               "latitude":  31.3,
+               "longitude":  120.58
+           },
+    "宿迁":  {
+               "latitude":  33.97,
+               "longitude":  118.28
+           },
+    "宿州":  {
+               "latitude":  33.63,
+               "longitude":  116.98
+           },
+    "绥化":  {
+               "latitude":  46.63,
+               "longitude":  126.98
+           },
+    "随州":  {
+               "latitude":  31.72,
+               "longitude":  113.37
+           },
+    "遂宁":  {
+               "latitude":  30.52,
+               "longitude":  105.57
+           },
+    "塔城":  {
+               "latitude":  46.75,
+               "longitude":  82.98
+           },
+    "台北":  {
+               "latitude":  25.02,
+               "longitude":  121.47
+           },
+    "台东":  {
+               "latitude":  22.75,
+               "longitude":  121.15
+           },
+    "台南":  {
+               "latitude":  23.32,
+               "longitude":  120.32
+           },
+    "台中":  {
+               "latitude":  24.15,
+               "longitude":  120.67
+           },
+    "台州":  {
+               "latitude":  28.68,
+               "longitude":  121.43
+           },
+    "太原":  {
+               "latitude":  37.87,
+               "longitude":  112.55
+           },
+    "泰安":  {
+               "latitude":  36.2,
+               "longitude":  117.08
+           },
+    "泰州":  {
+               "latitude":  32.45,
+               "longitude":  119.92
+           },
+    "唐山":  {
+               "latitude":  39.63,
+               "longitude":  118.2
+           },
+    "桃园":  {
+               "latitude":  24.97,
+               "longitude":  121.3
+           },
+    "天津":  {
+               "latitude":  39.12,
+               "longitude":  117.2
+           },
+    "天水":  {
+               "latitude":  34.58,
+               "longitude":  105.72
+           },
+    "铁岭":  {
+               "latitude":  42.3,
+               "longitude":  123.83
+           },
+    "通化":  {
+               "latitude":  41.73,
+               "longitude":  125.93
+           },
+    "通辽":  {
+               "latitude":  43.62,
+               "longitude":  122.27
+           },
+    "铜川":  {
+               "latitude":  34.9,
+               "longitude":  108.93
+           },
+    "铜陵":  {
+               "latitude":  30.95,
+               "longitude":  117.78
+           },
+    "吐鲁番":  {
+                "latitude":  42.95,
+                "longitude":  89.17
+            },
+    "威海":  {
+               "latitude":  37.52,
+               "longitude":  122.12
+           },
+    "潍坊":  {
+               "latitude":  36.7,
+               "longitude":  119.15
+           },
+    "渭南":  {
+               "latitude":  34.5,
+               "longitude":  109.5
+           },
+    "温州":  {
+               "latitude":  28,
+               "longitude":  120.7
+           },
+    "文山":  {
+               "latitude":  23.37,
+               "longitude":  104.25
+           },
+    "乌海":  {
+               "latitude":  39.67,
+               "longitude":  106.82
+           },
+    "乌兰察布":  {
+                 "latitude":  40.98,
+                 "longitude":  113.12
+             },
+    "乌鲁木齐":  {
+                 "latitude":  43.8,
+                 "longitude":  87.6
+             },
+    "无锡":  {
+               "latitude":  31.57,
+               "longitude":  120.3
+           },
+    "芜湖":  {
+               "latitude":  31.15,
+               "longitude":  118.57
+           },
+    "吴忠":  {
+               "latitude":  37.98,
+               "longitude":  106.2
+           },
+    "梧州":  {
+               "latitude":  23.48,
+               "longitude":  111.27
+           },
+    "武汉":  {
+               "latitude":  30.6,
+               "longitude":  114.3
+           },
+    "武威":  {
+               "latitude":  37.93,
+               "longitude":  102.63
+           },
+    "西安":  {
+               "latitude":  34.27,
+               "longitude":  108.93
+           },
+    "西宁":  {
+               "latitude":  36.62,
+               "longitude":  101.78
+           },
+    "西双版纳":  {
+                 "latitude":  22.02,
+                 "longitude":  100.8
+             },
+    "锡林郭勒":  {
+                 "latitude":  43.95,
+                 "longitude":  116.07
+             },
+    "咸宁":  {
+               "latitude":  29.85,
+               "longitude":  114.32
+           },
+    "咸阳":  {
+               "latitude":  34.33,
+               "longitude":  108.7
+           },
+    "香港":  {
+               "latitude":  22.2,
+               "longitude":  114.08
+           },
+    "湘潭":  {
+               "latitude":  27.78,
+               "longitude":  112.95
+           },
+    "湘西":  {
+               "latitude":  28.32,
+               "longitude":  109.73
+           },
+    "襄樊":  {
+               "latitude":  32.02,
+               "longitude":  112.15
+           },
+    "孝感":  {
+               "latitude":  30.93,
+               "longitude":  113.92
+           },
+    "忻州":  {
+               "latitude":  38.42,
+               "longitude":  112.73
+           },
+    "新北":  {
+               "latitude":  31.83,
+               "longitude":  119.97
+           },
+    "新乡":  {
+               "latitude":  35.2,
+               "longitude":  113.8
+           },
+    "新余":  {
+               "latitude":  27.82,
+               "longitude":  114.92
+           },
+    "新竹":  {
+               "latitude":  24.82,
+               "longitude":  120.95
+           },
+    "信阳":  {
+               "latitude":  32.13,
+               "longitude":  114.07
+           },
+    "邢台":  {
+               "latitude":  37.07,
+               "longitude":  114.48
+           },
+    "兴安":  {
+               "latitude":  50.42,
+               "longitude":  124.12
+           },
+    "徐州":  {
+               "latitude":  34.27,
+               "longitude":  117.18
+           },
+    "许昌":  {
+               "latitude":  34,
+               "longitude":  113.83
+           },
+    "宣城":  {
+               "latitude":  30.95,
+               "longitude":  118.75
+           },
+    "雅安":  {
+               "latitude":  29.98,
+               "longitude":  103
+           },
+    "烟台":  {
+               "latitude":  37.45,
+               "longitude":  121.43
+           },
+    "延安":  {
+               "latitude":  36.6,
+               "longitude":  109.48
+           },
+    "延边":  {
+               "latitude":  42.88,
+               "longitude":  129.5
+           },
+    "盐城":  {
+               "latitude":  33.35,
+               "longitude":  120.15
+           },
+    "扬州":  {
+               "latitude":  32.4,
+               "longitude":  119.4
+           },
+    "阳江":  {
+               "latitude":  21.87,
+               "longitude":  111.98
+           },
+    "阳泉":  {
+               "latitude":  37.85,
+               "longitude":  113.57
+           },
+    "伊春":  {
+               "latitude":  47.73,
+               "longitude":  128.9
+           },
+    "伊犁":  {
+               "latitude":  43.92,
+               "longitude":  81.32
+           },
+    "宜宾":  {
+               "latitude":  28.7,
+               "longitude":  104.55
+           },
+    "宜昌":  {
+               "latitude":  30.7,
+               "longitude":  111.28
+           },
+    "宜春":  {
+               "latitude":  27.8,
+               "longitude":  114.38
+           },
+    "宜兰":  {
+               "latitude":  24.77,
+               "longitude":  121.75
+           },
+    "益阳":  {
+               "latitude":  28.6,
+               "longitude":  112.32
+           },
+    "银川":  {
+               "latitude":  38.47,
+               "longitude":  106.28
+           },
+    "鹰潭":  {
+               "latitude":  28.27,
+               "longitude":  117.07
+           },
+    "营口":  {
+               "latitude":  40.67,
+               "longitude":  122.23
+           },
+    "永州":  {
+               "latitude":  26.43,
+               "longitude":  111.62
+           },
+    "榆林":  {
+               "latitude":  38.28,
+               "longitude":  109.73
+           },
+    "玉林":  {
+               "latitude":  22.63,
+               "longitude":  110.17
+           },
+    "玉树":  {
+               "latitude":  33,
+               "longitude":  97.02
+           },
+    "玉溪":  {
+               "latitude":  24.35,
+               "longitude":  102.55
+           },
+    "岳阳":  {
+               "latitude":  29.15,
+               "longitude":  113.12
+           },
+    "云浮":  {
+               "latitude":  22.92,
+               "longitude":  112.03
+           },
+    "云林":  {
+               "latitude":  23.72,
+               "longitude":  120.53
+           },
+    "运城":  {
+               "latitude":  35.02,
+               "longitude":  110.98
+           },
+    "枣庄":  {
+               "latitude":  34.82,
+               "longitude":  117.32
+           },
+    "湛江":  {
+               "latitude":  21.27,
+               "longitude":  110.35
+           },
+    "张家界":  {
+                "latitude":  29.13,
+                "longitude":  110.47
+            },
+    "张家口":  {
+                "latitude":  40.82,
+                "longitude":  114.88
+            },
+    "张掖":  {
+               "latitude":  38.93,
+               "longitude":  100.45
+           },
+    "彰化":  {
+               "latitude":  24.08,
+               "longitude":  120.53
+           },
+    "漳州":  {
+               "latitude":  24.52,
+               "longitude":  117.65
+           },
+    "长春":  {
+               "latitude":  43.9,
+               "longitude":  125.32
+           },
+    "长沙":  {
+               "latitude":  28.23,
+               "longitude":  112.93
+           },
+    "长治":  {
+               "latitude":  36.05,
+               "longitude":  113.03
+           },
+    "昭通":  {
+               "latitude":  27.33,
+               "longitude":  103.72
+           },
+    "肇庆":  {
+               "latitude":  23.05,
+               "longitude":  112.47
+           },
+    "镇江":  {
+               "latitude":  32.2,
+               "longitude":  119.45
+           },
+    "郑州":  {
+               "latitude":  34.75,
+               "longitude":  113.62
+           },
+    "中山":  {
+               "latitude":  38.92,
+               "longitude":  121.63
+           },
+    "中卫":  {
+               "latitude":  37.52,
+               "longitude":  105.18
+           },
+    "重庆":  {
+               "latitude":  29.57,
+               "longitude":  106.55
+           },
+    "舟山":  {
+               "latitude":  30,
+               "longitude":  122.2
+           },
+    "周口":  {
+               "latitude":  33.62,
+               "longitude":  114.65
+           },
+    "珠海":  {
+               "latitude":  22.27,
+               "longitude":  113.57
+           },
+    "株洲":  {
+               "latitude":  27.72,
+               "longitude":  113.13
+           },
+    "驻马店":  {
+                "latitude":  32.98,
+                "longitude":  114.02
+            },
+    "资阳":  {
+               "latitude":  28.6,
+               "longitude":  112.32
+           },
+    "淄博":  {
+               "latitude":  36.82,
+               "longitude":  118.05
+           },
+    "自贡":  {
+               "latitude":  29.35,
+               "longitude":  104.78
+           },
+    "遵义":  {
+               "latitude":  27.73,
+               "longitude":  106.92
+           }
+}
