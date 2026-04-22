@@ -15,8 +15,8 @@ export default {
         'comic-accent': '#FF4500',
       },
       fontFamily: {
-        'bangers': ['Bangers', 'cursive'],
-        'sans': ['"Noto Sans SC"', 'sans-serif'],
+        'bangers': ['Impact', '"Arial Black"', '"Segoe UI Black"', 'sans-serif'],
+        'sans': ['"Microsoft YaHei"', '"PingFang SC"', '"Hiragino Sans GB"', '"Segoe UI"', 'sans-serif'],
       },
       backgroundImage: {
         'halftone': 'url("/halftone.png")', // We will use CSS radial-gradient instead of an image

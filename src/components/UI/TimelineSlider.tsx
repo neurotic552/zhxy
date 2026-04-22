@@ -7,7 +7,8 @@ import { useMobile } from '../../hooks/useMobile';
 
 const MAX_TIMELINE_DAYS = 14;
 const TIMELINE_STEP = 0.01;
-const PLAYBACK_DAYS_PER_SECOND = 1.8;
+const PLAYBACK_SPEED_SCALE = 0.75;
+const PLAYBACK_DAYS_PER_SECOND = 1.8 * PLAYBACK_SPEED_SCALE;
 const MAX_PLAYBACK_DELTA_MS = 42;
 
 const offsetDateByDays = (baseDate: Date, days: number) =>
@@ -218,7 +219,7 @@ export const TimelineSlider: React.FC<TimelineSliderProps> = ({ events = [] }) =
 
   // UI Components
   return (
-    <div className="pointer-events-auto paper-texture flex flex-col items-end">
+    <div className={`pointer-events-auto paper-texture flex flex-col items-end ${isMobile ? 'w-full' : 'max-w-[calc(100vw-3rem)]'}`}>
       {/* App Title - Always at top of the panel */}
       {!isMobile && (
         <div className="mb-4 text-right">
@@ -231,8 +232,8 @@ export const TimelineSlider: React.FC<TimelineSliderProps> = ({ events = [] }) =
       )}
 
       {/* Timeline Controls - Simplified structure without conditional wrapper since we use early return */}
-      <div className={`${isMobile ? 'w-full' : 'w-[450px]'} comic-panel bg-comic-black ${isMobile ? 'p-4' : 'p-8'} rounded-none shadow-2xl halftone-bg-light comic-border-tear border-[#000]`}>
-        <div className={`flex justify-between items-center border-b-[6px] border-black speedlines ${isMobile ? 'mb-4 pb-3' : 'mb-6 pb-4'}`}>
+      <div className={`${isMobile ? 'w-full' : 'w-[min(450px,calc(100vw-5rem))]'} comic-panel bg-comic-black ${isMobile ? 'p-4' : 'pl-7 pr-10 py-8'} rounded-none shadow-2xl halftone-bg-light comic-border-tear border-[#000]`}>
+        <div className={`flex justify-between items-center border-b-[6px] border-black speedlines ${isMobile ? 'mb-4 pb-3' : 'mb-6 pb-4 pr-2'}`}>
           <div className={`flex items-center ${isMobile ? 'gap-2' : 'gap-3'}`}>
             <h3 className={`text-white font-black italic uppercase glitch-text ${isMobile ? 'text-[10px] tracking-[0.18em]' : 'text-xs tracking-[0.3em]'}`} data-text="// QUANTUM_TIMELINE //">
               // QUANTUM_TIMELINE //
@@ -312,7 +313,7 @@ export const TimelineSlider: React.FC<TimelineSliderProps> = ({ events = [] }) =
         </div>
       </div>
 
-      <div className={`mt-3 ${isMobile ? 'w-full grid-cols-3' : 'mt-4 w-[450px] grid-cols-3'} grid border-[4px] border-black shadow-[8px_8px_0px_#000]`}>
+      <div className={`mt-3 ${isMobile ? 'w-full grid-cols-3' : 'mt-4 w-[min(450px,calc(100vw-5rem))] grid-cols-3'} grid border-[4px] border-black shadow-[8px_8px_0px_#000]`}>
         {eventCards.map((event, index) => (
           <div
             key={event?.key ?? `timeline-event-slot-${index}`}

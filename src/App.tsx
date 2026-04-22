@@ -9,7 +9,6 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/divination" element={<Divination />} />
-        {/* Additional routes like /profile, /login can be added here later */}
       </Routes>
     </Router>
   );

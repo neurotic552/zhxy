@@ -159,6 +159,8 @@ export const Planet: React.FC<PlanetProps> = ({ name, radius, longitude, retrogr
   const offsetRef = useRef(Math.random() * step);
   const lastTimeRef = useRef(0);
 
+  const playbackSpeedScale = 0.75;
+
   const planetMotion = {
     getDisplayPosition(displayLongitude: number) {
       const displayAngle = (displayLongitude * Math.PI) / 180;
@@ -168,7 +170,7 @@ export const Planet: React.FC<PlanetProps> = ({ name, radius, longitude, retrogr
       };
     },
     getFollowStrength() {
-      return isTimelinePlaying ? 5 + timelinePlaybackSpeed * 1.8 : 10;
+      return isTimelinePlaying ? (5 + timelinePlaybackSpeed * 1.8) * playbackSpeedScale : 10;
     },
   };
 

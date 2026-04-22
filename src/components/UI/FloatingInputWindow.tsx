@@ -203,7 +203,7 @@ export const FloatingInputWindow: React.FC = () => {
 
   // UI Components
   return (
-    <div className={`comic-panel halftone-bg comic-border-tear border-[#000] p-1 ${isMobile ? 'w-full max-w-none max-h-[calc(100vh-1rem)] overflow-hidden' : 'w-[18rem]'}`}>
+    <div className={`comic-panel halftone-bg comic-border-tear border-[#000] p-1 ${isMobile ? 'w-full max-w-none max-h-[calc(100vh-1rem)] overflow-hidden' : 'w-[18rem] max-h-[calc(100vh-3rem)] overflow-hidden'}`}>
       <div className={`bg-comic-accent border-b-[6px] border-black flex justify-between items-center speedlines ${isMobile ? 'px-3 py-2.5' : 'px-4 py-3'}`}>
         <div>
           {isRealTime ? (
@@ -226,7 +226,7 @@ export const FloatingInputWindow: React.FC = () => {
         </button>
       </div>
 
-      <form onSubmit={interactions.handleSubmit} className={`${isMobile ? 'px-3 py-2.5 space-y-2.5 max-h-[calc(100vh-4.75rem)] overflow-y-auto' : 'px-4 py-4 space-y-3.5'} bg-comic-black/40 relative`}>
+      <form onSubmit={interactions.handleSubmit} className={`${isMobile ? 'px-3 py-2.5 space-y-2.5 max-h-[calc(100vh-4.75rem)] overflow-y-auto' : 'px-4 py-3.5 space-y-3 max-h-[calc(100vh-8rem)] overflow-y-auto'} bg-comic-black/40 relative custom-scrollbar`}>
         <div className="absolute inset-0 halftone-bg opacity-30 pointer-events-none"></div>
         
         <div className="relative z-10">
@@ -321,9 +321,9 @@ export const FloatingInputWindow: React.FC = () => {
           )}
         </div>
 
-        <div className={`relative z-10 flex flex-col ${isMobile ? 'space-y-2.5 mt-3 sticky bottom-0 bg-[linear-gradient(180deg,rgba(8,8,14,0)_0%,rgba(8,8,14,0.92)_20%,rgba(8,8,14,0.98)_100%)] pt-2 pb-1' : 'space-y-3 mt-5'}`}>
+        <div className={`relative z-10 flex flex-col ${isMobile ? 'space-y-2.5 mt-3 sticky bottom-0 bg-[linear-gradient(180deg,rgba(8,8,14,0)_0%,rgba(8,8,14,0.92)_20%,rgba(8,8,14,0.98)_100%)] pt-2 pb-1' : 'space-y-2.5 mt-4 pt-1 pb-1'}`}>
           {sunZodiac && (
-            <div className={`relative overflow-hidden border-[4px] border-black bg-comic-black/95 shadow-[8px_8px_0px_#000] halftone-bg-light ${isMobile ? 'px-2.5 py-2' : 'px-3 py-3'}`}>
+            <div className={`relative overflow-hidden border-[4px] border-black bg-comic-black/95 shadow-[8px_8px_0px_#000] halftone-bg-light ${isMobile ? 'px-2.5 py-2' : 'px-3 py-2.5'}`}>
               {isMobile ? (
                 <div className="relative flex items-center justify-between gap-2">
                   <div className="min-w-0">
@@ -341,36 +341,38 @@ export const FloatingInputWindow: React.FC = () => {
                   )}
                 </div>
               ) : (
-                <div className="relative flex flex-col gap-2.5">
+                <div className="relative flex flex-col gap-2">
                   <div className="flex items-start justify-between gap-3">
-                    <div className="inline-block w-fit px-2 py-1 text-[9px] font-black italic tracking-[0.18em] text-white border-[3px] border-black shadow-[4px_4px_0px_#111827] bg-comic-violet">
+                    <div className="inline-block w-fit px-2 py-1 text-[8px] font-black italic tracking-[0.14em] text-white border-[3px] border-black shadow-[4px_4px_0px_#111827] bg-comic-violet">
                       SUN SIGN
                     </div>
                     {ascendantSign && (
-                      <div className="inline-block w-fit px-2 py-1 text-[9px] font-black italic tracking-[0.16em] text-white border-[3px] border-black shadow-[4px_4px_0px_#111827] bg-comic-black">
+                      <div className="inline-block w-fit px-2 py-1 text-[8px] font-black italic tracking-[0.12em] text-white border-[3px] border-black shadow-[4px_4px_0px_#111827] bg-comic-black">
                         ASC {ascendantSign.replace('座', '')}
                       </div>
                     )}
                   </div>
 
-                  <div className="text-[28px] font-black italic leading-none text-white tracking-[0.03em]">
+                  <div className="text-[24px] font-black italic leading-none text-white tracking-[0.02em]">
                     {sunZodiac}
                   </div>
 
-                  <div className="text-[10px] font-black uppercase tracking-[0.14em] italic text-white/70">
+                  <div className="text-[9px] font-black uppercase tracking-[0.1em] italic text-white/70">
                     {ascendantSign ? `RISING ${ascendantSign.replace('座', '')}` : 'SOLAR-LED DISPLAY'}
                   </div>
                 </div>
               )}
             </div>
           )}
-          <NeonButton
-            type="submit"
-            disabled={loading}
-            className={`w-full shadow-[8px_8px_0px_#000] italic font-black tracking-[0.05em] ${isMobile ? 'py-2 text-[16px]' : 'py-3 text-[28px]'}`}
-          >
+          <div className={isMobile ? '' : 'sticky bottom-0 bg-[linear-gradient(180deg,rgba(8,8,14,0)_0%,rgba(8,8,14,0.92)_28%,rgba(8,8,14,0.98)_100%)] pt-2 pb-1'}>
+            <NeonButton
+              type="submit"
+              disabled={loading}
+              className={`w-full shadow-[8px_8px_0px_#000] italic font-black ${isMobile ? 'py-2 text-[16px] tracking-[0.05em]' : 'py-2.5 text-[22px] tracking-[0.02em]'}`}
+            >
             {loading ? 'CALC...' : 'SHOW ME'}
-          </NeonButton>
+            </NeonButton>
+          </div>
         </div>
       </form>
     </div>

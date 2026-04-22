@@ -1451,26 +1451,43 @@ const AspectPrimaryBridge: React.FC<{
 };
 
 const AspectConnectionLine: React.FC<{ connection: AspectConnectionData }> = ({ connection }) => {
-  const lineMaterialRef = useRef<THREE.LineBasicMaterial | null>(null);
+  const lineMaterialRef = useRef<THREE.Material | null>(null);
   const nodeRefs = useRef<Array<THREE.Mesh | null>>([]);
   const geometry = useMemo(() => new THREE.BufferGeometry().setFromPoints(connection.points), [connection.points]);
+  const tubeCurve = useMemo(() => {
+    const [start, end] = connection.points;
+    return new THREE.LineCurve3(start, end);
+  }, [connection.points]);
+  const tubeGeometry = useMemo(
+    () => new THREE.TubeGeometry(tubeCurve, 24, Math.max(connection.beamWidth, 0.02), 8, false),
+    [connection.beamWidth, tubeCurve]
+  );
   const line = useMemo(() => {
-    const material = new THREE.LineBasicMaterial({
-      color: connection.color,
-      transparent: true,
-      opacity: 0,
-      depthWrite: false,
-    });
+    const isPrimary = Boolean(connection.isPrimary);
+    const material = isPrimary
+      ? new THREE.LineBasicMaterial({
+          color: connection.color,
+          transparent: true,
+          opacity: 0,
+          depthWrite: false,
+        })
+      : new THREE.MeshBasicMaterial({
+          color: connection.color,
+          transparent: true,
+          opacity: 0,
+          depthWrite: false,
+        });
     lineMaterialRef.current = material;
-    return new THREE.Line(geometry, material);
-  }, [connection.color, geometry]);
+    return isPrimary ? new THREE.Line(geometry, material) : new THREE.Mesh(tubeGeometry, material);
+  }, [connection.color, connection.isPrimary, geometry, tubeGeometry]);
 
   useEffect(() => {
     return () => {
       lineMaterialRef.current?.dispose();
       geometry.dispose();
+      tubeGeometry.dispose();
     };
-  }, [geometry]);
+  }, [geometry, tubeGeometry]);
 
   useFrame((state) => {
     const pulse = connection.isPrimary ? 0.76 + 0.24 * Math.sin(state.clock.elapsedTime * connection.pulseSpeed) : 1;
@@ -1498,7 +1515,7 @@ const AspectConnectionLine: React.FC<{ connection: AspectConnectionData }> = ({ 
         eventBoost * 0.12
       : 0.08 + connection.strength * 0.035 + eventBoost * 0.06;
 
-    if (lineMaterialRef.current) {
+    if (lineMaterialRef.current && 'opacity' in lineMaterialRef.current) {
       lineMaterialRef.current.opacity = lineOpacity;
     }
 
